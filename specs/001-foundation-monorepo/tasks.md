@@ -18,14 +18,14 @@
 
 **Purpose**: Initialize the repository foundation and shared workspace metadata.
 
-- [ ] T001 Initialize Go module for Instancr in `go.mod`
-- [ ] T002 Create root monorepo package metadata and workspace scripts in `package.json`
-- [ ] T003 [P] Create root ignore rules for Go, Node, local env files, and generated output in `.gitignore`
-- [ ] T004 [P] Create Next.js app metadata placeholder for marketing site in `apps/site/package.json`
-- [ ] T005 [P] Create Next.js app metadata placeholder for product dashboard in `apps/dashboard/package.json`
-- [ ] T006 Create minimal Go API command placeholder in `cmd/api/main.go`
-- [ ] T007 Create minimal Go server agent command placeholder in `cmd/agent/main.go`
-- [ ] T008 Create minimal Go CLI command placeholder in `cmd/cli/main.go`
+- [X] T001 Initialize Go module for Instancr in `go.mod`
+- [X] T002 Create root monorepo package metadata and workspace scripts in `package.json`
+- [X] T003 [P] Create root ignore rules for Go, Node, local env files, and generated output in `.gitignore`
+- [X] T004 [P] Create Next.js app metadata placeholder for marketing site in `apps/site/package.json`
+- [X] T005 [P] Create Next.js app metadata placeholder for product dashboard in `apps/dashboard/package.json`
+- [X] T006 Create minimal Go API command placeholder in `cmd/api/main.go`
+- [X] T007 Create minimal Go server agent command placeholder in `cmd/agent/main.go`
+- [X] T008 Create minimal Go CLI command placeholder in `cmd/cli/main.go`
 
 ---
 
@@ -35,12 +35,12 @@
 
 **CRITICAL**: No user story work should begin until this phase is complete.
 
-- [ ] T009 Create internal package placeholders in `internal/api/doc.go`, `internal/config/doc.go`, `internal/database/doc.go`, `internal/servers/doc.go`, `internal/agents/doc.go`, `internal/events/doc.go`, `internal/deployments/doc.go`, `internal/telemetry/doc.go`, `internal/scanner/doc.go`, and `internal/doctor/doc.go`
-- [ ] T010 [P] Create future integration placeholders with explicit non-implementation guards in `internal/cloud/aws/doc.go`, `internal/docker/doc.go`, and `internal/caddy/doc.go`
-- [ ] T011 [P] Create documentation folder placeholders in `docs/product/README.md`, `docs/architecture/README.md`, `docs/decisions/README.md`, and `docs/runbooks/README.md`
-- [ ] T012 [P] Create infrastructure placeholder docs with scope guards in `infra/docker/README.md`, `infra/compose/README.md`, and `infra/aws/README.md`
-- [ ] T013 [P] Create example workload placeholder docs in `examples/node-express/README.md`, `examples/nextjs/README.md`, and `examples/nestjs-postgres/README.md`
-- [ ] T014 Create shared contracts package placeholder in `pkg/contracts/doc.go`
+- [X] T009 Create internal package placeholders in `internal/api/doc.go`, `internal/config/doc.go`, `internal/database/doc.go`, `internal/servers/doc.go`, `internal/agents/doc.go`, `internal/events/doc.go`, `internal/deployments/doc.go`, `internal/telemetry/doc.go`, `internal/scanner/doc.go`, and `internal/doctor/doc.go`
+- [X] T010 [P] Create future integration placeholders with explicit non-implementation guards in `internal/cloud/aws/doc.go`, `internal/docker/doc.go`, and `internal/caddy/doc.go`
+- [X] T011 [P] Create documentation folder placeholders in `docs/product/README.md`, `docs/architecture/README.md`, `docs/decisions/README.md`, and `docs/runbooks/README.md`
+- [X] T012 [P] Create infrastructure placeholder docs with scope guards in `infra/docker/README.md`, `infra/compose/README.md`, and `infra/aws/README.md`
+- [X] T013 [P] Create example workload placeholder docs in `examples/node-express/README.md`, `examples/nextjs/README.md`, and `examples/nestjs-postgres/README.md`
+- [X] T014 Create shared contracts package placeholder in `pkg/contracts/doc.go`
 
 **Checkpoint**: Required repository areas exist and are preserved in version control.
 
@@ -54,15 +54,15 @@
 
 ### Implementation for User Story 1
 
-- [ ] T015 [P] [US1] Write contributor-facing project overview, scope, quickstart pointers, and non-goals in `README.md`
-- [ ] T016 [P] [US1] Write product specification summary and v1 boundaries in `SPEC.md`
-- [ ] T017 [P] [US1] Preserve Spec Kit plan guidance and project agent expectations in `AGENTS.md`
-- [ ] T018 [P] [US1] Write public roadmap with explicit excluded platforms and future milestones in `ROADMAP.md`
-- [ ] T019 [P] [US1] Write build-in-public notes and communication expectations in `BUILD-IN-PUBLIC.md`
-- [ ] T020 [P] [US1] Write security policy covering secrets, credentials, raw agent tokens, and reporting in `SECURITY.md`
-- [ ] T021 [P] [US1] Write contribution guide covering small PRs, validation, docs updates, and constitution alignment in `CONTRIBUTING.md`
-- [ ] T022 [US1] Add Apache-2.0 license text in `LICENSE`
-- [ ] T023 [US1] Validate root documentation completeness against SC-001 in `specs/001-foundation-monorepo/quickstart.md`
+- [X] T015 [P] [US1] Write contributor-facing project overview, scope, quickstart pointers, and non-goals in `README.md`
+- [X] T016 [P] [US1] Write product specification summary and v1 boundaries in `SPEC.md`
+- [X] T017 [P] [US1] Preserve Spec Kit plan guidance and project agent expectations in `AGENTS.md`
+- [X] T018 [P] [US1] Write public roadmap with explicit excluded platforms and future milestones in `ROADMAP.md`
+- [X] T019 [P] [US1] Write build-in-public notes and communication expectations in `BUILD-IN-PUBLIC.md`
+- [X] T020 [P] [US1] Write security policy covering secrets, credentials, raw agent tokens, and reporting in `SECURITY.md`
+- [X] T021 [P] [US1] Write contribution guide covering small PRs, validation, docs updates, and constitution alignment in `CONTRIBUTING.md`
+- [X] T022 [US1] Add Apache-2.0 license text in `LICENSE`
+- [X] T023 [US1] Validate root documentation completeness against SC-001 in `specs/001-foundation-monorepo/quickstart.md`
 
 **Checkpoint**: User Story 1 is independently complete when the root docs and license explain the project foundation without requiring source-code inspection.
 
@@ -76,12 +76,12 @@
 
 ### Implementation for User Story 2
 
-- [ ] T024 [P] [US2] Create minimal marketing site app files in `apps/site/app/page.tsx`, `apps/site/next.config.js`, and `apps/site/tsconfig.json`
-- [ ] T025 [P] [US2] Create minimal product dashboard app files in `apps/dashboard/app/page.tsx`, `apps/dashboard/next.config.js`, and `apps/dashboard/tsconfig.json`
-- [ ] T026 [P] [US2] Document command placeholder behavior and non-goals in `cmd/api/README.md`, `cmd/agent/README.md`, and `cmd/cli/README.md`
-- [ ] T027 [P] [US2] Document internal package responsibilities and placeholder status in `internal/api/README.md`, `internal/config/README.md`, `internal/database/README.md`, `internal/servers/README.md`, `internal/agents/README.md`, `internal/events/README.md`, `internal/deployments/README.md`, `internal/telemetry/README.md`, `internal/scanner/README.md`, and `internal/doctor/README.md`
-- [ ] T028 [US2] Document future integration scope guards in `internal/cloud/aws/README.md`, `internal/docker/README.md`, and `internal/caddy/README.md`
-- [ ] T029 [US2] Validate project area navigation against SC-002 with filesystem checks in `specs/001-foundation-monorepo/quickstart.md`
+- [X] T024 [P] [US2] Create minimal marketing site app files in `apps/site/app/page.tsx`, `apps/site/next.config.js`, and `apps/site/tsconfig.json`
+- [X] T025 [P] [US2] Create minimal product dashboard app files in `apps/dashboard/app/page.tsx`, `apps/dashboard/next.config.js`, and `apps/dashboard/tsconfig.json`
+- [X] T026 [P] [US2] Document command placeholder behavior and non-goals in `cmd/api/README.md`, `cmd/agent/README.md`, and `cmd/cli/README.md`
+- [X] T027 [P] [US2] Document internal package responsibilities and placeholder status in `internal/api/README.md`, `internal/config/README.md`, `internal/database/README.md`, `internal/servers/README.md`, `internal/agents/README.md`, `internal/events/README.md`, `internal/deployments/README.md`, `internal/telemetry/README.md`, `internal/scanner/README.md`, and `internal/doctor/README.md`
+- [X] T028 [US2] Document future integration scope guards in `internal/cloud/aws/README.md`, `internal/docker/README.md`, and `internal/caddy/README.md`
+- [X] T029 [US2] Validate project area navigation against SC-002 with filesystem checks in `specs/001-foundation-monorepo/quickstart.md`
 
 **Checkpoint**: User Story 2 is independently complete when maintainers can verify all requested repository areas from directory listings and placeholder files.
 
@@ -95,14 +95,14 @@
 
 ### Implementation for User Story 3
 
-- [ ] T030 [P] [US3] Define AgentEvent, event source, event level, and event category contracts in `pkg/contracts/events.go`
-- [ ] T031 [P] [US3] Define scanner request, result, runtime, service requirement, finding, and status contracts in `pkg/contracts/scanner.go`
-- [ ] T032 [P] [US3] Define diagnosis check, target, finding, severity, status, and recommendation contracts in `pkg/contracts/diagnosis.go`
-- [ ] T033 [P] [US3] Define server and agent identity/status contracts in `pkg/contracts/servers.go` and `pkg/contracts/agents.go`
-- [ ] T034 [P] [US3] Define deployment status and deployment event reference contracts in `pkg/contracts/deployments.go`
-- [ ] T035 [P] [US3] Define machine-readable error contract and retryability fields in `pkg/contracts/errors.go`
-- [ ] T036 [US3] Run `gofmt` on `pkg/contracts/events.go`, `pkg/contracts/scanner.go`, `pkg/contracts/diagnosis.go`, `pkg/contracts/servers.go`, `pkg/contracts/agents.go`, `pkg/contracts/deployments.go`, and `pkg/contracts/errors.go`
-- [ ] T037 [US3] Validate shared contract coverage against SC-003 in `specs/001-foundation-monorepo/contracts/shared-contracts.md`
+- [X] T030 [P] [US3] Define AgentEvent, event source, event level, and event category contracts in `pkg/contracts/events.go`
+- [X] T031 [P] [US3] Define scanner request, result, runtime, service requirement, finding, and status contracts in `pkg/contracts/scanner.go`
+- [X] T032 [P] [US3] Define diagnosis check, target, finding, severity, status, and recommendation contracts in `pkg/contracts/diagnosis.go`
+- [X] T033 [P] [US3] Define server and agent identity/status contracts in `pkg/contracts/servers.go` and `pkg/contracts/agents.go`
+- [X] T034 [P] [US3] Define deployment status and deployment event reference contracts in `pkg/contracts/deployments.go`
+- [X] T035 [P] [US3] Define machine-readable error contract and retryability fields in `pkg/contracts/errors.go`
+- [X] T036 [US3] Run `gofmt` on `pkg/contracts/events.go`, `pkg/contracts/scanner.go`, `pkg/contracts/diagnosis.go`, `pkg/contracts/servers.go`, `pkg/contracts/agents.go`, `pkg/contracts/deployments.go`, and `pkg/contracts/errors.go`
+- [X] T037 [US3] Validate shared contract coverage against SC-003 in `specs/001-foundation-monorepo/contracts/shared-contracts.md`
 
 **Checkpoint**: User Story 3 is independently complete when all shared contract categories exist and compile as Go types without implementing workflows.
 
@@ -116,11 +116,11 @@
 
 ### Implementation for User Story 4
 
-- [ ] T038 [P] [US4] Create bug report issue template in `.github/ISSUE_TEMPLATE/bug_report.yml`
-- [ ] T039 [P] [US4] Create feature request issue template in `.github/ISSUE_TEMPLATE/feature_request.yml`
-- [ ] T040 [P] [US4] Create pull request checklist template in `.github/pull_request_template.md`
-- [ ] T041 [US4] Create CI workflow skeleton that runs foundation-safe validation in `.github/workflows/ci.yml`
-- [ ] T042 [US4] Validate GitHub collaboration metadata against SC-006 in `specs/001-foundation-monorepo/quickstart.md`
+- [X] T038 [P] [US4] Create bug report issue template in `.github/ISSUE_TEMPLATE/bug_report.yml`
+- [X] T039 [P] [US4] Create feature request issue template in `.github/ISSUE_TEMPLATE/feature_request.yml`
+- [X] T040 [P] [US4] Create pull request checklist template in `.github/pull_request_template.md`
+- [X] T041 [US4] Create CI workflow skeleton that runs foundation-safe validation in `.github/workflows/ci.yml`
+- [X] T042 [US4] Validate GitHub collaboration metadata against SC-006 in `specs/001-foundation-monorepo/quickstart.md`
 
 **Checkpoint**: User Story 4 is independently complete when issue templates, PR template, and CI workflow skeleton exist and require no cloud credentials or AI keys.
 
@@ -130,10 +130,10 @@
 
 **Purpose**: Final validation and consistency across the completed foundation.
 
-- [ ] T043 Run `go test ./...` from repository root and record expected outcome in `specs/001-foundation-monorepo/quickstart.md`
-- [ ] T044 Verify excluded runtime workflows are absent using repository search and document any acceptable documentation-only matches in `specs/001-foundation-monorepo/quickstart.md`
-- [ ] T045 Review all placeholder docs for no secrets, no raw tokens, no implemented AWS/Docker/Caddy behavior, and no AI calls in `README.md`, `SECURITY.md`, `internal/cloud/aws/README.md`, `internal/docker/README.md`, `internal/caddy/README.md`, `infra/aws/README.md`, `infra/docker/README.md`, and `infra/compose/README.md`
-- [ ] T046 Update task completion notes or implementation deviations in `specs/001-foundation-monorepo/tasks.md`
+- [X] T043 Run `go test ./...` from repository root and record expected outcome in `specs/001-foundation-monorepo/quickstart.md`
+- [X] T044 Verify excluded runtime workflows are absent using repository search and document any acceptable documentation-only matches in `specs/001-foundation-monorepo/quickstart.md`
+- [X] T045 Review all placeholder docs for no secrets, no raw tokens, no implemented AWS/Docker/Caddy behavior, and no AI calls in `README.md`, `SECURITY.md`, `internal/cloud/aws/README.md`, `internal/docker/README.md`, `internal/caddy/README.md`, `infra/aws/README.md`, `infra/docker/README.md`, and `infra/compose/README.md`
+- [X] T046 Update task completion notes or implementation deviations in `specs/001-foundation-monorepo/tasks.md`
 
 ---
 
@@ -235,3 +235,10 @@ After Phase 2, separate contributors can own US1 docs, US2 structure/app placeho
 - Do not implement agent registration, heartbeat, AWS integration, Docker deployment, Caddy setup, AI calls, Kubernetes, ECS, EKS, Lambda, Terraform export, billing, or multi-cloud execution.
 - Do not add secrets, credentials, raw agent tokens, or destructive server commands.
 - Commit after each completed phase or logical task group.
+
+## Completion Notes
+
+- Completed on 2026-06-04.
+- `go test ./...` passed.
+- Scope scan found only documentation/specification references to excluded behavior, not runtime implementations.
+- No deviations from the implementation plan were required.

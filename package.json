@@ -1,0 +1,17 @@
+{
+  "name": "instancr",
+  "private": true,
+  "version": "0.0.0",
+  "description": "Go-first open-source deployment control plane foundation.",
+  "workspaces": [
+    "apps/site",
+    "apps/dashboard"
+  ],
+  "scripts": {
+    "test": "go test ./...",
+    "test:go": "go test ./...",
+    "build": "npm run build --workspaces --if-present",
+    "dev:site": "npm --workspace apps/site run dev",
+    "dev:dashboard": "npm --workspace apps/dashboard run dev"
+  }
+}

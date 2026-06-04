@@ -70,6 +70,8 @@ go test ./...
 
 Expected outcome: Go packages compile and tests pass. Minimal command entrypoints under `cmd/api`, `cmd/agent`, and `cmd/cli` do not execute product workflows.
 
+Observed on 2026-06-04: `go test ./...` passed for all Go packages; current packages have no test files.
+
 ## 4. Inspect Shared Contracts
 
 ```sh
@@ -88,6 +90,8 @@ rg "register|heartbeat|terraform|kubernetes|eks|ecs|lambda|openai|anthropic|llm|
 
 Expected outcome: any matches are documentation, specification, roadmap, or explicit non-goal references, not runtime implementation.
 
+Observed on 2026-06-04: matches were documentation, specification, task, quickstart, and placeholder README references only. No runtime implementation of excluded workflows was found.
+
 ## 6. Validate GitHub Collaboration Metadata
 
 ```sh
@@ -97,3 +101,5 @@ test -f .github/workflows/ci.yml
 ```
 
 Expected outcome: pull request template, at least one issue template, and CI workflow skeleton exist.
+
+Observed on 2026-06-04: pull request template, issue templates, and CI workflow skeleton exist.

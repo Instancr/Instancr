@@ -1,0 +1,45 @@
+name: Feature request
+description: Propose a focused Instancr capability.
+title: "[Feature]: "
+labels:
+  - enhancement
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Instancr v1 is AWS EC2-focused, Go-first, and AI-independent. Keep requests aligned with deployment speed, diagnostics, security, or production confidence.
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What user or operational problem should this solve?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+      description: Describe the capability and expected outcome.
+    validations:
+      required: true
+  - type: textarea
+    id: non_goals
+    attributes:
+      label: Non-goals
+      description: What should this explicitly avoid?
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - API
+        - Agent
+        - CLI
+        - Scanner
+        - Doctor
+        - Dashboard
+        - Site
+        - Documentation
+        - Other
+    validations:
+      required: true
